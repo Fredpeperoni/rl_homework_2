@@ -1,0 +1,8 @@
+# Python 3.11; NumPy 1.x для совместимости с PyTorch 2.2.2
+numpy==1.26.4
+matplotlib==3.11.2
+gymnasium==1.4.0
+torch==2.2.2
+ipykernel==7.4.0
+moviepy==2.2.1
+imageio-ffmpeg==0.8.1
